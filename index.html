@@ -702,6 +702,16 @@
       box-shadow: 0 15px 35px rgba(0,0,0,0.06);
     }
 
+    .product-card.sold-out {
+      opacity: 0.72;
+      cursor: not-allowed;
+    }
+
+    .product-card.sold-out:hover {
+      transform: none;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+    }
+
     .product-badge {
       position: absolute;
       top: 15px;
@@ -716,6 +726,11 @@
       z-index: 2;
       box-shadow: 0 4px 12px rgba(192, 38, 45, 0.25);
       text-transform: uppercase;
+    }
+
+    .product-badge.sold-out-badge {
+      background-color: #333333;
+      box-shadow: none;
     }
 
     .product-img {
@@ -763,9 +778,16 @@
       border-radius: 30px;
     }
 
-    .btn:hover {
+    .btn:hover:not(:disabled) {
       background: #111111;
       color: #ffffff;
+    }
+
+    .btn:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      border-color: #cccccc;
+      color: #777777;
     }
 
     .btn-buy-now {
@@ -775,7 +797,7 @@
       font-weight: 800;
     }
 
-    .btn-buy-now:hover {
+    .btn-buy-now:hover:not(:disabled) {
       background-color: var(--accent-red);
       border-color: var(--accent-red);
       color: #ffffff;
@@ -2090,36 +2112,35 @@
         <h3>PANTS</h3>
       </div>
       <main class="catalog">
-        <article class="product-card" onclick="openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">
+        <article class="product-card" onclick="openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">
           <div class="product-badge">NUEVO INGRESO</div>
           <img src="PANS NEGRO.jpg" alt="Pants Gnush Minimalista" class="product-img">
           <h3>PANTS GNUSH MINIMALISTA</h3>
           <p class="price">Q.175.00</p>
           <div class="card-buttons-group">
-            <button class="btn" onclick="event.stopPropagation(); openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">AÑADIR AL CARRITO</button>
-            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, true, false, true, ['Negro'], 'pants')">COMPRAR AHORA</button>
+            <button class="btn" onclick="event.stopPropagation(); openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">AÑADIR AL CARRITO</button>
+            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('PANTS GNUSH MINIMALISTA', { 'Negro': ['PANS NEGRO.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, true, false, true, ['Negro'], 'pants')">COMPRAR AHORA</button>
           </div>
         </article>
 
-        <article class="product-card" onclick="openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">
+        <article class="product-card" onclick="openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">
           <div class="product-badge">NUEVO INGRESO</div>
           <img src="PANS NEGRO 2.jpg" alt="Pants GH Athletic" class="product-img">
           <h3>PANTS GH ATHLETIC</h3>
           <p class="price">Q.175.00</p>
           <div class="card-buttons-group">
-            <button class="btn" onclick="event.stopPropagation(); openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">AÑADIR AL CARRITO</button>
-            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, true, false, true, ['Negro'], 'pants')">COMPRAR AHORA</button>
+            <button class="btn" onclick="event.stopPropagation(); openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">AÑADIR AL CARRITO</button>
+            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('PANTS GH ATHLETIC', { 'Negro': ['PANS NEGRO 2.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, true, false, true, ['Negro'], 'pants')">COMPRAR AHORA</button>
           </div>
         </article>
 
-        <article class="product-card" onclick="openProductModal('PANTS GH MONOGRAM', { 'Negro': ['PANS NEGRO 3.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">
-          <div class="product-badge">NUEVO INGRESO</div>
+        <article class="product-card sold-out" onclick="event.stopPropagation();">
+          <div class="product-badge sold-out-badge">NO DISPONIBLE</div>
           <img src="PANS NEGRO 3.jpg" alt="Pants GH Monogram" class="product-img">
           <h3>PANTS GH MONOGRAM</h3>
           <p class="price">Q.175.00</p>
           <div class="card-buttons-group">
-            <button class="btn" onclick="event.stopPropagation(); openProductModal('PANTS GH MONOGRAM', { 'Negro': ['PANS NEGRO 3.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, false, false, true, ['Negro'], 'pants')">AÑADIR AL CARRITO</button>
-            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('PANTS GH MONOGRAM', { 'Negro': ['PANS NEGRO 3.jpg'] }, 175, 'Pants 100% Algodón (Alta Calidad).\nCorte Baggy.\nDiseño exclusivo de Gnush.\nEnvios a Todo el País.\n\nMedidas por Talla:\n- Talla S: 30 cm de ancho con elástico para cintura / 104 cm de largo\n- Talla M: 32 cm de ancho con elástico para cintura / 106 cm de largo\n- Talla L: 34 cm de ancho con elástico para cintura / 108 cm de largo\n- Talla XL: 36 cm de ancho con elástico para cintura / 110 cm de largo\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', false, true, false, true, ['Negro'], 'pants')">COMPRAR AHORA</button>
+            <button class="btn" disabled>NO DISPONIBLE</button>
           </div>
         </article>
       </main>
@@ -2622,6 +2643,7 @@
     function updateSizeAvailability() {
       const isHoodie = currentCategoryType === 'hoodie';
       const isTshirt = (currentCategoryType === 'tshirt' || currentCategoryType === 'tee');
+      const isPants = currentCategoryType === 'pants';
       const isBlack = (selectedColor === 'Negro');
       const isWhite = (selectedColor === 'Blanco');
 
@@ -2630,7 +2652,16 @@
       const lBtn = Array.from(document.querySelectorAll('.size-btn')).find(b => b.innerText === 'L');
       const xlBtn = Array.from(document.querySelectorAll('.size-btn')).find(b => b.innerText === 'XL');
 
-      if (isHoodie) {
+      if (isPants) {
+        if (sBtn) sBtn.classList.add('disabled-size');
+        if (mBtn) mBtn.classList.add('disabled-size');
+        if (lBtn) lBtn.classList.remove('disabled-size');
+        if (xlBtn) xlBtn.classList.remove('disabled-size');
+
+        if (selectedSize === 'S' || selectedSize === 'M') {
+          selectSize('L');
+        }
+      } else if (isHoodie) {
         if (sBtn) sBtn.classList.add('disabled-size');
         
         if (isBlack) {
@@ -3150,3 +3181,4 @@
 
 </body>
 </html>
+```[cite: 3]
