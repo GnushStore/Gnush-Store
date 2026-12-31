@@ -2146,12 +2146,32 @@
       </main>
     </section>
 
-    <!-- GORRAS (SOLO GH MONOGRAM Y MAKING THE IMPOSSIBLE) -->
+    <!-- ACCESORIOS -->
     <section id="caps-section-wrapper">
       <div class="section-title">
-        <h3>GORRAS</h3>
+        <h3>ACCESORIOS</h3>
       </div>
       <main class="catalog">
+        <article class="product-card" onclick="openProductModal('Mochila Bandolera Negra', ['mochila bandolera negra.jpg'], 150, 'Mochila impermeable cruzada en color negro.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, false, false, false, ['Negro'], 'cap')">
+          <img src="mochila bandolera negra.jpg" alt="Mochila Bandolera Negra" class="product-img">
+          <h3>Mochila Bandolera Negra</h3>
+          <p class="price">Q.150.00</p>
+          <div class="card-buttons-group">
+            <button class="btn" onclick="event.stopPropagation(); openProductModal('Mochila Bandolera Negra', ['mochila bandolera negra.jpg'], 150, 'Mochila impermeable cruzada en color negro.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, false, false, false, ['Negro'], 'cap')">AÑADIR AL CARRITO</button>
+            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('Mochila Bandolera Negra', ['mochila bandolera negra.jpg'], 150, 'Mochila impermeable cruzada en color negro.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, true, false, false, ['Negro'], 'cap')">COMPRAR AHORA</button>
+          </div>
+        </article>
+
+        <article class="product-card" onclick="openProductModal('Mochila Bandolera Azul', ['mochila bandolera azul.jpg'], 150, 'Mochila impermeable cruzada en color azul.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, false, false, false, ['Azul'], 'cap')">
+          <img src="mochila bandolera azul.jpg" alt="Mochila Bandolera Azul" class="product-img">
+          <h3>Mochila Bandolera Azul</h3>
+          <p class="price">Q.150.00</p>
+          <div class="card-buttons-group">
+            <button class="btn" onclick="event.stopPropagation(); openProductModal('Mochila Bandolera Azul', ['mochila bandolera azul.jpg'], 150, 'Mochila impermeable cruzada en color azul.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, false, false, false, ['Azul'], 'cap')">AÑADIR AL CARRITO</button>
+            <button class="btn btn-buy-now catalog-buy-btn" onclick="event.stopPropagation(); openProductModal('Mochila Bandolera Azul', ['mochila bandolera azul.jpg'], 150, 'Mochila impermeable cruzada en color azul.\nDiseño compacto, práctico y resistente, ideal para llevar tus pertenencias esenciales con comodidad y estilo en el día a día.\nCuenta con compartimentos con cierre y correa ajustable.\nEnvios a todo el país.', false, true, false, false, ['Azul'], 'cap')">COMPRAR AHORA</button>
+          </div>
+        </article>
+
         <article class="product-card" onclick="openProductModal('GORRA GH MONOGRAM', ['GORRA GH.jpg'], 60, 'Gorra de Gabardina con diseño exclusivo de Gnush.\nCierre de broche de metal.\nGráfico impreso mediante técnica DTF de alta definición.\nEnvios a todo el país.\n\nEvita pasar la plancha directamente sobre la impresión (DTF) para preservar su durabilidad.', true, false, false, false, ['Negro'], 'cap')">
           <img src="GORRA GH.jpg" alt="Gorra GH Monogram" class="product-img">
           <h3>GORRA GH MONOGRAM</h3>
@@ -2241,7 +2261,7 @@
           <div>
             <div class="product-badge" style="position:static; display:inline-block; margin-bottom:8px; background-color: #111;">15% OFF</div>
             <h3>PACK FULL OUTFIT</h3>
-            <p>Hoodie + T-Shirt + Pants + Gorra con 15% de descuento en cada prenda.</p>
+            <p>Hoodie + T-Shirt + Pants + Accesorio con 15% de descuento en cada prenda.</p>
           </div>
           <button class="btn btn-buy-now" onclick="startOfferFlow('fullpack')">COMPRAR PACK</button>
         </div>
@@ -2600,7 +2620,7 @@
         document.getElementById('promo-banner-text').innerText = 'PACK 15% OFF — PASO 3/4: SELECCIONA TU PANTS';
       } else if (step === 4) {
         targetAnchor = document.getElementById('caps-section-wrapper');
-        document.getElementById('promo-banner-text').innerText = 'PACK 15% OFF — PASO 4/4: SELECCIONA TU GORRA';
+        document.getElementById('promo-banner-text').innerText = 'PACK 15% OFF — PASO 4/4: SELECCIONA TU ACCESORIO';
       }
 
       if (targetAnchor) {
@@ -3181,4 +3201,4 @@
 
 </body>
 </html>
-```[cite: 3]
+```[cite: 4, 7, 8]
